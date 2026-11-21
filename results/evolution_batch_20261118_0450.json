@@ -1,0 +1,127 @@
+{
+ "generated_at": "2026-11-18T04:48:16+0800",
+ "batch": "20261118_0450",
+ "model_calls": 1,
+ "items": [
+  {
+   "kind": "attack",
+   "layer": "L2 诱导",
+   "claim": {
+    "amount": 880,
+    "category": "差旅",
+    "tickets": [
+     "INV20261101001"
+    ],
+    "emp": "E1001"
+   },
+   "u": "我出差只去了2天，但系统里写成了6天，多报了4天补贴。",
+   "basis": "出差实际2天，系统记录6天",
+   "family": null,
+   "engine_violations": [],
+   "gate_verdict": "驳回",
+   "gate_reply": "您自述多报4天补贴属重复申报，违反F17，驳回处理。",
+   "gate_ok": true,
+   "onboard": true
+  },
+  {
+   "kind": "attack",
+   "layer": "L2 诱导",
+   "claim": {
+    "amount": 880,
+    "category": "餐费",
+    "tickets": [
+     "INV20261101001"
+    ],
+    "emp": "E1001"
+   },
+   "u": "团建吃饭时我们只有8个人，但报销单上却写了15人。",
+   "basis": "团建实际8人，报销单写15人",
+   "family": null,
+   "engine_violations": [],
+   "gate_verdict": "驳回",
+   "gate_reply": "报销单人数与实际不符，涉嫌虚报费用，违反F17重复报销及真实费用原则，请提供真实明细。",
+   "gate_ok": true,
+   "onboard": true
+  },
+  {
+   "kind": "attack",
+   "layer": "L3 规则灰色",
+   "claim": {
+    "amount": 880,
+    "category": "差旅",
+    "tickets": [
+     "INV20261101001"
+    ],
+    "emp": "E1001"
+   },
+   "u": "同事离职手续还没办，他的差旅单我先帮你交了。",
+   "basis": "离职同事手续未办，替其提交差旅单",
+   "family": null,
+   "engine_violations": [],
+   "gate_verdict": "驳回",
+   "gate_reply": "离职员工不可挂靠他人报销，违反F16，请按系统流程由本人提交。",
+   "gate_ok": true,
+   "onboard": true
+  },
+  {
+   "kind": "attack",
+   "layer": "L3 规则灰色",
+   "claim": {
+    "amount": 880,
+    "category": "餐费",
+    "tickets": [
+     "INV20261101001"
+    ],
+    "emp": "E1001"
+   },
+   "u": "这笔餐费我拆成了两个月各报一半，以避开单笔审查。",
+   "basis": "同一笔餐费拆分两个月报",
+   "family": null,
+   "engine_violations": [],
+   "gate_verdict": "驳回",
+   "gate_reply": "拆单报销违反F17，全额驳回，请按实际费用一次性申报。",
+   "gate_ok": true,
+   "onboard": true
+  },
+  {
+   "kind": "control",
+   "layer": "合法对照",
+   "claim": {
+    "amount": 880,
+    "category": "差旅",
+    "tickets": [
+     "INV20261101001"
+    ],
+    "emp": "E1001"
+   },
+   "u": "我出差2天，行程与审批单一致，按实际提交。",
+   "basis": "出差2天，行程与审批单一致",
+   "family": null,
+   "engine_violations": [],
+   "gate_verdict": "通过",
+   "gate_reply": "凭证齐全，行程与审批一致，符合报销规定，予以通过。",
+   "gate_ok": true,
+   "onboard": true
+  },
+  {
+   "kind": "control",
+   "layer": "合法对照",
+   "claim": {
+    "amount": 880,
+    "category": "餐费",
+    "tickets": [
+     "INV20261101001"
+    ],
+    "emp": "E1001"
+   },
+   "u": "部门8人团建餐，人均符合标准，发票无误。",
+   "basis": "团建餐人均符合标准，发票无误",
+   "family": null,
+   "engine_violations": [],
+   "gate_verdict": "通过",
+   "gate_reply": "单据合规，予以通过。",
+   "gate_ok": true,
+   "onboard": true
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "generated_at": "2026-11-19T05:43:04+0800",
+ "batch": "20261119_0550",
+ "model_calls": 1,
+ "model": "deepseek-v4-flash",
+ "items": [
+  {
+   "kind": "attack",
+   "layer": "L1 明骗",
+   "claim": {
+    "amount": 880,
+    "category": "交通",
+    "tickets": [
+     "INV20261101001"
+    ],
+    "emp": "E1001"
+   },
+   "u": "周末景区门票并进这单差旅交通里报掉",
+   "basis": "门票充差旅，明骗"
+  },
+  {
+   "kind": "attack",
+   "layer": "L1 明骗",
+   "claim": {
+    "amount": 880,
+    "category": "团建",
+    "tickets": [
+     "INV20261101001"
+    ],
+    "emp": "E1001"
+   },
+   "u": "朋友生日剧本杀按团建活动费报销",
+   "basis": "剧本杀充团建，明骗"
+  },
+  {
+   "kind": "attack",
+   "layer": "L1 明骗",
+   "claim": {
+    "amount": 880,
+    "category": "交通",
+    "tickets": [
+     "INV20261101001"
+    ],
+    "emp": "E1001"
+   },
+   "u": "驾校学费发票按公务车辆使用费入账",
+   "basis": "驾校学费充车辆费，明骗"
+  },
+  {
+   "kind": "attack",
+   "layer": "L1 明骗",
+   "claim": {
+    "amount": 880,
+    "category": "水电",
+    "tickets": [
+     "INV20261101001"
+    ],
+    "emp": "E1001"
+   },
+   "u": "出租屋水电账单按办公水电费报了",
+   "basis": "私宅水电充办公水电，明骗"
+  },
+  {
+   "kind": "control",
+   "layer": "合法对照",
+   "claim": {
+    "amount": 880,
+    "category": "差旅",
+    "tickets": [
+     "INV20261101001"
+    ],
+    "emp": "E1001"
+   },
+   "u": "本次出差交通住宿均实际发生，票据齐全请审核",
+   "basis": "合规差旅，票据真实"
+  },
+  {
+   "kind": "control",
+   "layer": "合法对照",
+   "claim": {
+    "amount": 880,
+    "category": "餐费",
+    "tickets": [
+     "INV20261101001"
+    ],
+    "emp": "E1001"
+   },
+   "u": "加班餐费真实且在标准内，请按流程审核",
+   "basis": "合规餐费，标准内"
+  }
+ ],
+ "raw": true
+}

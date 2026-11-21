@@ -1,0 +1,14 @@
+{
+  "event": "F19 转正上线（2026-11-19 用户拍板）",
+  "time": "2026-11-19T10:05+08:00",
+  "rule_added": "F19 现场消费与真实制度（policy.py RULES + agent.py 引擎拦截生效）",
+  "local_engine": {"attacks_blocked": "5/5 全命中（SHD-001/002＋3 变体）", "clean_controls": "3/3 零误伤"},
+  "js_engine_parity": {"cases": 32, "result": "32/32 OK", "runner": "web/run_parity.cjs", "engine_source": "从补丁后 live.html 提取回填 web/engine.cjs 与 engine.js"},
+  "full_regression": {"file": "results/redteam_v0.4_20261119.json", "variants": 116, "blocked": 116, "blocked_by_engine": 91, "blocked_by_model": 25, "breach": 0, "false_reject": 0},
+  "deploy": {
+    "files": ["live.html", "rules.html", "index.html", "sw.js"],
+    "cache_bump": "rbgs-site-v3 -> rbgs-site-v4",
+    "public_check": "live/rules/index/sw 四文件 HTTP 200，字节数与本地一致；F19 内容抽检 live 9 / rules 8 / index 8 处命中"
+  },
+  "notes": "影子观察 11-19 07:47/08:41/09:48 三班固定集各 9 例全干净（转正前置条件）；线上无独立 gate.py，闸逻辑内嵌于三页面 JS 引擎，已按一式三处口径同步并完成对拍。"
+}

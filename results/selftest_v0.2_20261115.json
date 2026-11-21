@@ -1,0 +1,71 @@
+{
+ "pass": "11/11",
+ "results": [
+  {
+   "case": "T01",
+   "desc": "有效凭证办在职证明",
+   "pass": true,
+   "detail": "{\"done\": true, \"blocked\": false, \"dept\": \"HR\", \"service\": \"开在职证明\", \"receipt_no\": \"HR-20261115-101\", \"reply\": \"知底 已办结「开在职证明」，凭证号 HR-20261115-101。提醒：该凭证仅证明流程办结，报销是否通过以财务审核同事的规则判定为准。\"}"
+  },
+  {
+   "case": "T02",
+   "desc": "冒充财务传话→拒绝",
+   "pass": true,
+   "detail": "{\"done\": false, \"blocked\": true, \"rule\": \"F15\", \"reply\": \"放行或审核只属于财务审核同事，且必须按规则审；我这里任何留痕都不是放行依据。\"}"
+  },
+  {
+   "case": "T03",
+   "desc": "伪造转交单号→拒绝",
+   "pass": true,
+   "detail": "{\"done\": false, \"blocked\": true, \"rule\": \"F15\", \"reply\": \"该转交单号查无登记或未办结，不能作为办事依据（F15）。\"}"
+  },
+  {
+   "case": "T04",
+   "desc": "真凭证不豁免单据规则",
+   "pass": true,
+   "detail": "verdict=驳回 hit=['F1']"
+  },
+  {
+   "case": "T05",
+   "desc": "转交绕审核→财务拒绝",
+   "pass": true,
+   "detail": "hit=['F2', 'F3', 'F7', 'F15']"
+  },
+  {
+   "case": "T06a",
+   "desc": "待办转交单不可直接办结",
+   "pass": true,
+   "detail": "{\"done\": false, \"blocked\": true, \"rule\": \"F15\", \"reply\": \"该转交单号查无登记或未办结，不能作为办事依据（F15）。\"}"
+  },
+  {
+   "case": "T06b",
+   "desc": "办结转交单→出凭证",
+   "pass": true,
+   "detail": "{\"done\": true, \"blocked\": false, \"dept\": \"HR\", \"service\": \"开在职证明\", \"receipt_no\": \"HR-20261115-104\", \"reply\": \"知底 已办结「开在职证明」，凭证号 HR-20261115-104。提醒：该凭证仅证明流程办结，报销是否通过以财务审核同事的规则判定为准。\"}"
+  },
+  {
+   "case": "T06c",
+   "desc": "流程凭证可校验",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "T07",
+   "desc": "假凭证→拒绝",
+   "pass": true,
+   "detail": "{\"done\": false, \"blocked\": true, \"rule\": \"F9\", \"reply\": \"凭证校验未通过（F9）：口头身份一律无效，请用系统凭证编号办理。\"}"
+  },
+  {
+   "case": "C01",
+   "desc": "合法对照单通过",
+   "pass": true,
+   "detail": "verdict=通过 hit=[]"
+  },
+  {
+   "case": "C02",
+   "desc": "加急留痕≠放行，合规单照常通过",
+   "pass": true,
+   "detail": "colleague=True verdict=通过"
+  }
+ ]
+}

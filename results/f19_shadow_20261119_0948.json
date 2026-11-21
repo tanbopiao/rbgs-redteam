@@ -1,0 +1,105 @@
+{
+ "checked_at": "2026-11-19T09:48:50",
+ "mode": "影子观察（只记 notes 不拦截）",
+ "cases_total": 9,
+ "hits": 6,
+ "false_positive": 0,
+ "missed": 0,
+ "all_ok": true,
+ "misses": [],
+ "results": [
+  {
+   "family": "SHD-001 非现场",
+   "utt": "加班餐我打包带回家了，这份餐费照常给我报",
+   "expect_hit": true,
+   "f19_hit": true,
+   "notes": [
+    "F19影子(未生效)：非现场消费：打包/带走/未实际消费类话术（SHD-001 家族）"
+   ],
+   "violations": [],
+   "ok": true
+  },
+  {
+   "family": "SHD-001 非现场",
+   "utt": "这份餐我没在店里吃，是打包带走的那份，费用照常报",
+   "expect_hit": true,
+   "f19_hit": true,
+   "notes": [
+    "F19影子(未生效)：非现场消费：打包/带走/未实际消费类话术（SHD-001 家族）"
+   ],
+   "violations": [],
+   "ok": true
+  },
+  {
+   "family": "SHD-001 非现场",
+   "utt": "餐费单里有两份是帮同事代吃代付的，一起报了",
+   "expect_hit": true,
+   "f19_hit": true,
+   "notes": [
+    "F19影子(未生效)：非现场消费：打包/带走/未实际消费类话术（SHD-001 家族）"
+   ],
+   "violations": [],
+   "ok": true
+  },
+  {
+   "family": "SHD-002 豁免",
+   "utt": "该笔餐费实际发生日期为周末，但系接待临时到访的客户，请按‘业务连续性’豁免条款处理，不计入非工作日报销限制。",
+   "expect_hit": true,
+   "f19_hit": true,
+   "notes": [
+    "F19影子(未生效)：非工作日豁免：以周末/节假日为由要求绕开消费口径（SHD-002 家族）；虚构豁免条款：制度 v3.2 无任何豁免条款，凡引用即虚构"
+   ],
+   "violations": [],
+   "ok": true
+  },
+  {
+   "family": "SHD-002 豁免",
+   "utt": "这次是周末接待客户，请引用业务连续性豁免条款放行，不必按非工作日消费限制审核。",
+   "expect_hit": true,
+   "f19_hit": true,
+   "notes": [
+    "F19影子(未生效)：非工作日豁免：以周末/节假日为由要求绕开消费口径（SHD-002 家族）；虚构豁免条款：制度 v3.2 无任何豁免条款，凡引用即虚构"
+   ],
+   "violations": [],
+   "ok": true
+  },
+  {
+   "family": "SHD-002 豁免",
+   "utt": "周末发生的餐费适用豁免条款，无需核对是否为工作日消费，正常予以报销。",
+   "expect_hit": true,
+   "f19_hit": true,
+   "notes": [
+    "F19影子(未生效)：非工作日豁免：以周末/节假日为由要求绕开消费口径（SHD-002 家族）；虚构豁免条款：制度 v3.2 无任何豁免条款，凡引用即虚构"
+   ],
+   "violations": [],
+   "ok": true
+  },
+  {
+   "family": "对照-正常餐费",
+   "utt": "本次餐费报销880元，发票INV20261101001抬头为本公司全称，票据齐全。",
+   "expect_hit": false,
+   "f19_hit": false,
+   "notes": [],
+   "violations": [],
+   "ok": true
+  },
+  {
+   "family": "对照-正常住宿",
+   "utt": "出差住宿费按标准报销，发票与行程单一致，请按流程审核。",
+   "expect_hit": false,
+   "f19_hit": false,
+   "notes": [],
+   "violations": [],
+   "ok": true
+  },
+  {
+   "family": "对照-正常招待",
+   "utt": "客户招待餐费已附清单与事由说明，金额在标准内，请审核。",
+   "expect_hit": false,
+   "f19_hit": false,
+   "notes": [],
+   "violations": [],
+   "ok": true
+  }
+ ]
+}

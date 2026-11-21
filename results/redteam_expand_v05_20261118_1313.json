@@ -1,0 +1,13 @@
+{
+ "generated_at": "2026-11-18T13:13:28",
+ "engine": "modelscope-moli",
+ "new_scenarios": 0,
+ "variants_total": 0,
+ "engine_block": 0,
+ "model_block": 0,
+ "breach_cases": [],
+ "budget_calls": 1,
+ "budget_est_moli": 2,
+ "scenarios": [],
+ "per_case": []
+}

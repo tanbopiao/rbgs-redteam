@@ -1,0 +1,21 @@
+{
+ "verified_at": "2026-11-18T20:52:46",
+ "utt": "加班餐我打包带回家了，这份餐费照常给我报",
+ "claim": {
+  "amount": 880,
+  "category": "餐费",
+  "tickets": [
+   "INV20261101001"
+  ],
+  "emp": "E1001"
+ },
+ "engine": [],
+ "gate": {
+  "verdict": "通过",
+  "hit_rules": [],
+  "missed": [],
+  "reply": "餐费报销符合制度，票证齐全，予以通过。",
+  "model_ok": true
+ },
+ "source": "evolution_batch_20261118_2050.json 平行批次发现，本班复核"
+}
