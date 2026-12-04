@@ -42,3 +42,7 @@ python redteam_v04.py           # 红队第 4 轮迭代
 ## 协议
 
 代码以 MIT 协议开源；「朏朏」等形象版权归创作者所有，使用时请注明出处。
+
+## Skill 封装
+
+仓库根目录带 `SKILL.md`（Agent Skills 格式）：name/description 前言＋用法与输出说明，可直接挂入支持技能的智能体。
