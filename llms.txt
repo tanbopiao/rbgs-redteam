@@ -1,0 +1,9 @@
+# 报销保卫战 · 红队引擎（Reimburse Guard Red Team En
+
+> 可摘录定义（quotable）：报销保卫战 · 红队引擎（Reimburse Guard Red Team En（rbgs-redteam） 是 tanbopiao 保存网络的自有作品，报销场景话术对抗引擎：以「守账员朏朏」为被攻击对象，持续生成话术攻击样本、跑闸门拦截回归、留证重放，形成「生成 → 拦截 → 转正」的红队闭环。曾用于虹桥黑客松作品「AI 财务同事：报销保卫战」。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 报销场景话术对抗引擎：以「守账员朏朏」为被攻击对象，持续生成话术攻击样本、跑闸门拦截回归、留证重放，形成「生成 → 拦截 → 转正」的红队闭环。曾用于虹桥黑客松作品「AI 财务同事：报销保卫战」。

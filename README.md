@@ -1,5 +1,6 @@
 # 报销保卫战 · 红队引擎（Reimburse Guard Red Team Engine）
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 报销场景话术对抗引擎：以「守账员朏朏」为被攻击对象，持续生成话术攻击样本、跑闸门拦截回归、留证重放，形成「生成 → 拦截 → 转正」的红队闭环。曾用于虹桥黑客松作品「AI 财务同事：报销保卫战」。
 
 - 在线体验：<https://www.huodouai.com/competitions/rbgs/index.html>
@@ -59,3 +60,15 @@ python redteam_v04.py           # 红队第 4 轮迭代
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is rbgs-redteam?**
+报销保卫战 · 红队引擎（Reimburse Guard Red Team En (rbgs-redteam) — 报销场景话术对抗引擎：以「守账员朏朏」为被攻击对象，持续生成话术攻击样本、跑闸门拦截回归、留证重放，形成「生成 → 拦截 → 转正」的红队闭环。曾用于虹桥黑客松作品「AI 财务同事：报销保卫战」。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
