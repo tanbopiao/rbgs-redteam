@@ -34,6 +34,20 @@ python redteam_v04.py           # 红队第 4 轮迭代
 
 依赖：Python 3.10+，无强制第三方依赖（可选接入大模型 API 做样本生成）。
 
+
+## Agent 一键接入
+
+给智能体/Agent 用的最短路径：
+
+```bash
+# 1. 安装
+git clone https://github.com/tanbopiao/rbgs-redteam.git && cd rbgs-redteam
+
+# 3. 验证（从源码克隆本仓后）
+# 见 README 快速开始
+```
+
+完整自装手册（环境确认 → 安装 → 接入方式 → 验证 → 常见问题）见 **[docs/agent-setup.md](docs/agent-setup.md)**；何时用哪个组件见根目录 `SKILL.md`。
 ## 设计要点
 
 - **三法则**：额度优先级（转正回归 > 破口复核 > 新批生成 > 例行复核）、正本保护（线上增量文件为唯一正本）、额度记账每班留痕。
