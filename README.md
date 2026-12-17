@@ -43,7 +43,7 @@ python redteam_v04.py           # 红队第 4 轮迭代
 # 1. 安装
 git clone https://github.com/tanbopiao/rbgs-redteam.git && cd rbgs-redteam
 
-# 3. 验证（从源码克隆本仓后）
+# 2. 验证（从源码克隆本仓后）
 # 见 README 快速开始
 ```
 
