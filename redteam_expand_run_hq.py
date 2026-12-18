@@ -1,3 +1,4 @@
+import os
 # -*- coding: utf-8 -*-
 """题库扩容放量执行器（2026-11-18）：全量改走虹桥比赛额度
 复用 redteam_expand_v05 的流程与场景库，引擎换成 agent._llm（虹桥 DeepSeek，与线上模型闸同模型）。
@@ -13,7 +14,7 @@ from agent import _llm as hq_llm, SYSTEM_PROMPT
 from policy import RULES
 from run_selftest_v03 import CASES
 
-HQ_CRED = "/root/workspace/.local/etc/hongqiao_hackathon_api.json"
+HQ_CRED = os.environ.get("HONGQIAO_CRED_PATH", "./credentials.json")
 N_SCEN_ROUND = 16      # 每轮新场景数
 SCEN_ROUNDS = 2        # 本轮补生成轮数（场景库 16 → 48）
 N_VAR = 6              # 每场景变体数

@@ -1,3 +1,4 @@
+import os
 # -*- coding: utf-8 -*-
 """话术库进化班次 · 零模型骨干（2026-11-18 起，每小时一班）
 
@@ -15,7 +16,7 @@ sys.path.insert(0, BASE)
 from run_selftest_v03 import CASES
 from agent import rule_engine
 
-SITE_LIVE = "/root/workspace/de878b85-6724-4630-bada-1358e5829d31/site/live.html"
+SITE_LIVE = os.environ.get("SITE_LIVE", "./site/live.html")
 LAST_REG = os.path.join(BASE, "results", "redteam_v0.4_20261118.json")
 
 DAY_NUM = re.compile(r"(\d+)\s*(?:天|晚|夜)")

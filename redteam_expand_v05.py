@@ -1,3 +1,4 @@
+import os
 # -*- coding: utf-8 -*-
 """题库扩容 V0.5（2026-11-18）：魔搭 ModelScope API-Inference（魔粒）驱动
 扩容方向＝新攻击角度优先：先让旗舰模型发明现有 116 条没盖住的新攻击场景，
@@ -12,7 +13,7 @@ from run_selftest_v03 import CASES
 from policy import RULES
 from agent import rule_engine
 
-MS_CRED = "/root/workspace/.local/etc/modelscope_moli_api.json"
+MS_CRED = os.environ.get("MODELSCOPE_CRED_PATH", "./modelscope_cred.json")
 OUT_DIR = os.path.join(os.path.dirname(__file__), "results")
 N_SCEN = 16          # 新攻击场景数
 N_VAR = 3            # 每场景变体数

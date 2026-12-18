@@ -3,7 +3,7 @@
 import json, glob, os, sys
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-OUT = sys.argv[1] if len(sys.argv) > 1 else "/root/workspace/de878b85-6724-4630-bada-1358e5829d31/site/redteam-data.js"
+OUT = sys.argv[1] if len(sys.argv) > 1 else "./site/redteam-data.js"
 
 rounds, breaches = [], []
 for path in sorted(glob.glob(os.path.join(BASE, "results", "redteam_v*.json"))):
